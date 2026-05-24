@@ -19,3 +19,5 @@ Variables are:
 - N -> Number of receive antennas.
 
 This code is intended for research purposes. Some tasks could be further automated; for example, the selection of geodesic indices is currently performed by running the script diametral_set.m and then manually adjusting the indices.
+
+![Example for T=2, M=1, L=4](shere.png)
