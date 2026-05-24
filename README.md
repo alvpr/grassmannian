@@ -20,4 +20,8 @@ Variables are:
 
 This code is intended for research purposes. Some tasks could be further automated; for example, the selection of geodesic indices is currently performed by running the script diametral_set.m and then manually adjusting the indices.
 
-![Example for T=2, M=1, L=4](./sphere.png)
+**Example for T=2, M=1 and L=4**
+
+<p align="center">
+  <img src="./sphere.png" alt="Grassmannian constellation example" width="600">
+</p>
