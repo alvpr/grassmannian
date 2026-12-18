@@ -2,9 +2,10 @@
 
 Structure family of Grassmannian constellations for MIMO noncoherent communications. The proposed constellation design is built upon the geodesic curves of the Grassmann manifold, thereby exploiting its underlying geometric structure. Remarkably, the obtained space-time constellations have a single nonzero entry per row, meaning that a single antenna is active in transmission per time slot.
 
+## Please cite the paper
 The paper is open access and avaliable here (IEEE Transactions on Wireless Communications): https://ieeexplore.ieee.org/document/11639612
 
-**Citation**: Á. Pendás-Recondo and E. Pendás-Recondo, "A Structured Family of Grassmannian Constellations via Geodesic Mapping for MIMO Noncoherent Communications," in *IEEE Transactions on Wireless Communications*, vol. 25, pp. 21089-21104, 2026, doi: 10.1109/TWC.2026.3717208
+> Á. Pendás-Recondo and E. Pendás-Recondo, "A Structured Family of Grassmannian Constellations via Geodesic Mapping for MIMO Noncoherent Communications," in IEEE Transactions on Wireless Communications, vol. 25, pp. 21089-21104, 2026, doi: 10.1109/TWC.2026.3717208
 
 Contributors:
 - [Álvaro Pendás-Recondo](https://scholar.google.com/citations?user=akuJpAIAAAAJ&hl=en)
